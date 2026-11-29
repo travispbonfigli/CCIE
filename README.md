@@ -1,2 +1,11 @@
 # CCIE
-A repository of CCIE study materials and VIRL topologies for prospective learners
+
+A repository for **Cisco CCIE** study materials and VIRL / Cisco Modeling Labs (CML) topologies for prospective learners.
+
+## Status
+
+This repository is a placeholder. The study materials described above haven't been published here yet.
+
+## Contributing
+
+Suggestions are welcome. Open an issue to propose topics or resources.
